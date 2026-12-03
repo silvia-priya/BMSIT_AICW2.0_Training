@@ -1,0 +1,11 @@
+customer_id,gender,senior_citizen,partner,dependents,tenure_months,phone_service,internet_service,online_security,tech_support,contract,payment_method,monthly_charges,total_charges,churn
+CUST-00001,Male,1,No,No,72,Yes,DSL,No,Yes,Month-to-month,Electronic check,39.08,,No
+CUST-00002,Female,0,No,Yes,6,Yes,Fiber optic,No,Yes,Two year,Mailed check,75.01,508.2,No
+CUST-00003,Male,0,Yes,No,29,Yes,No,No internet service,No internet service,One year,Credit card,43.13,1327.75,No
+CUST-00004,Female,0,Yes,Yes,53,Yes,Fiber optic,Yes,No,Two year,Electronic check,81.4,4298.49,No
+CUST-00005,Female,0,Yes,No,22,Yes,Fiber optic,Yes,No,One year,Electronic check,61.11,1389.44,No
+CUST-00006,Male,0,Yes,No,68,Yes,Fiber optic,Yes,No,Month-to-month,Electronic check,70.11,4643.81,Yes
+CUST-00007,Female,0,Yes,No,71,Yes,DSL,Yes,No,One year,Mailed check,54.56,3874.74,No
+CUST-00008,Female,0,Yes,No,50,Yes,DSL,No,No,Month-to-month,Bank transfer,39.65,1984.28,No
+CUST-00009,Female,0,No,No,29,Yes,No,No internet service,No internet service,One year,Electronic check,27.69,845.17,No
+CUST-00009,Female,0,No,No,29,Yes,No,No internet service,No internet service,One year,Electronic check,27.69,845.17,No
