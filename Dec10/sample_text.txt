@@ -1,0 +1,40 @@
+The king rules the kingdom with his queen.
+The queen is the wife of the king.
+The prince is the son of the king and the queen.
+The princess is the daughter of the king and the queen.
+A man works hard and a woman works hard.
+The man is the husband and the woman is the wife.
+The boy is the son and the girl is the daughter.
+The king is a powerful man and the queen is a powerful woman.
+The prince is a young man and the princess is a young woman.
+The dog barks at the cat in the garden.
+The cat chases the mouse in the house.
+The dog and the cat are pets and love their owner.
+The puppy is a young dog and the kitten is a young cat.
+The dog eats meat and the cat drinks milk.
+The mouse runs away from the cat and the cat runs after the mouse.
+The teacher teaches students in the classroom.
+The student learns data science from the teacher.
+The student reads a book and the teacher explains the lesson.
+The teacher uses a laptop to teach machine learning to students.
+The student writes code on the laptop and learns python.
+Machine learning models learn patterns from data.
+Data science uses python and machine learning to solve problems.
+The model is trained on data and then predicts new values.
+A good model learns patterns and a bad model learns noise.
+Python is a popular language for data science and machine learning.
+Students learn python and then learn machine learning.
+The cricket team plays a match in the stadium.
+The batsman hits the ball and the bowler throws the ball.
+The captain leads the team and the team wins the match.
+The fans cheer for the team in the stadium.
+The bowler takes a wicket and the batsman scores runs.
+The team practices cricket every day to win the match.
+I drink coffee in the morning and tea in the evening.
+She drinks tea and he drinks coffee.
+Coffee and tea are hot drinks and people love them.
+He eats rice and she eats bread for lunch.
+Rice and bread are food and people eat them every day.
+The chef cooks food in the kitchen.
+The chef cooks rice and the chef bakes bread.
+People drink tea or coffee after eating food.
